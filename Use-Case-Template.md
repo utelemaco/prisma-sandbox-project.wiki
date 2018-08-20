@@ -18,6 +18,4 @@
 
 > 6.3 Exception
 
-7. Trigger
-
-8. Stakeholders
+7. Stakeholders
